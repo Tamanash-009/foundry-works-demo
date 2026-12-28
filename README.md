@@ -3,6 +3,7 @@
 <h1>Foundry Works.</h1>
 <p><strong>Built for what's next.</strong></p>
 <p>A fictional commercial-construction website concept, designed as an independent portfolio demonstration.</p>
+<p><strong><a href="https://foundry-works-demo-beta.vercel.app/">Open the live fictional concept</a></strong></p>
 </div>
 
 ![Foundry Works hero, featuring an original illustrated industrial building](docs/preview-desktop.jpg)
@@ -89,6 +90,7 @@ flowchart LR
 | Browser checks | 26/26 pass on local production build: project filters/details, keyboard dismissal and focus restoration, invalid/valid brief, actual Markdown download, no submission request, mobile menu, offline reload and no page errors |
 | Responsive | No horizontal overflow at 320/360/375/390/768 CSS pixels; desktop and mobile captures |
 | Build | Static build successful, no runtime packages |
+| Public release | Vercel production READY; anonymous homepage and all 19 deployed static files matched the locally tested build byte-for-byte |
 | Offline | Service worker controlled a page; offline reload and filtering verified after a complete online visit |
 | Content | All concepts, images and brand explicitly fictional; no real customer details or fabricated commercial evidence |
 
@@ -101,7 +103,7 @@ FOUNDRY_ARTIFACTS=/tmp/foundry-artifacts python tests/browser.py
 # Optional CHROMIUM_PATH for an existing Playwright-compatible Chromium binary
 ```
 
-Physical-device installation, all browsers, screen-reader acceptance, public deployment and any real inquiry integration require separate validation. Offline operation needs a complete initial online load.
+Physical-device installation, all browsers, screen-reader acceptance and any real inquiry integration require separate validation. Local browser interaction testing and signed-out HTTP asset verification are separate gates. Offline operation needs a complete initial online load.
 
 ## For a real client
 
