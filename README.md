@@ -91,6 +91,7 @@ flowchart LR
 | Responsive | No horizontal overflow at 320/360/375/390/768 CSS pixels; desktop and mobile captures |
 | Build | Static build successful, no runtime packages |
 | Public release | Vercel production READY; anonymous homepage and all 19 deployed static files matched the locally tested build byte-for-byte |
+| Independent live smoke | Fresh public browser: Commercial filter returned only Workplace courtyard; case detail showed the fictional marker; synthetic local brief preview and actual downloaded Markdown contained the entered values and explicit no-inquiry-sent disclaimer. Live network trace not performed; local no-submission-request check passed. |
 | Offline | Service worker controlled a page; offline reload and filtering verified after a complete online visit |
 | Content | All concepts, images and brand explicitly fictional; no real customer details or fabricated commercial evidence |
 
