@@ -1,0 +1,1 @@
+{"name":"foundry-works-demo","version":"1.0.0","private":true,"type":"module","description":"Fictional B2B commercial construction website concept with original architectural illustrations.","scripts":{"dev":"node scripts/serve.mjs","build":"node scripts/build.mjs","test":"node --test tests/model.test.mjs"},"engines":{"node":">=20"}}

@@ -1,0 +1,26 @@
+PASS prominent fictional-concept badge
+PASS three concepts initially displayed
+PASS Industrial filter returns exactly expected concept
+PASS Commercial filter returns exactly expected concept
+PASS Infrastructure filter returns exactly expected concept
+PASS case-study detail opens
+PASS detail consistently labels fiction
+PASS Escape closes case-study detail
+PASS focus returns to opening image button
+PASS All concepts restores portfolio
+PASS too-short objective blocks preview
+PASS valid inquiry opens explicit local preview
+PASS preview contains actual entered content
+PASS actual Markdown download contains draft and demo disclaimer
+PASS draft workflow creates no submission request
+PASS closing preview preserves form draft in current page
+PASS no horizontal overflow at 320px
+PASS no horizontal overflow at 360px
+PASS no horizontal overflow at 375px
+PASS no horizontal overflow at 390px
+PASS no horizontal overflow at 768px
+PASS mobile expandable navigation
+PASS mobile navigation closes after link selection
+PASS offline cached page works
+PASS offline filter operates
+PASS no page errors throughout complete local workflow
