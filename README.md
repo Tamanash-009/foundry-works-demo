@@ -6,13 +6,32 @@
 <p><strong><a href="https://foundry-works-demo-beta.vercel.app/">Open the live fictional concept</a></strong></p>
 </div>
 
+## Website preview
+
 ![Foundry Works hero, featuring an original illustrated industrial building](docs/preview-desktop.jpg)
+
+*Actual desktop screenshot of this fictional website concept.*
 
 ## Project purpose
 
 Commercial construction buyers need a concise visual introduction and a way to explore the relevant project type before beginning an inquiry. Foundry Works presents a possible website design with a distinctive architectural editorial style, a filterable project index, structured case-study detail and a private, local project-brief flow.
 
 **This is not an existing construction company, contractor, client engagement, completed project or real-world offer.** Every project scenario, artwork and brand element is a fictional design concept. The site makes no claim about clients, completed projects, certifications, team headcount, revenue, safety record or financial results.
+
+## Intended audience and use cases
+
+| Audience | What the concept demonstrates |
+| --- | --- |
+| Construction business owners and marketing teams | A focused capabilities page and project portfolio that helps prospective buyers find relevant work. |
+| Prospective commercial project buyers | Browse project categories, inspect illustrative project details and draft a structured local brief. |
+| Frontend designers and developers | Responsive editorial composition, original artwork, keyboard-friendly interactions and a privacy-preserving brief flow. |
+
+## Experience the demo
+
+1. Open the live website and scroll to the project index.
+2. Filter between industrial, commercial and infrastructure concepts; open a project for the detailed scenario.
+3. Open the project brief, enter fictional requirements, check the local preview and download the Markdown.
+4. On a narrow screen, use the mobile menu and inspect the same project details. Nothing is submitted to a business or stored remotely.
 
 ### Design direction
 
@@ -35,11 +54,9 @@ The design research used publicly accessible first-party construction-sector web
 
 ![The actual filterable project index](docs/preview-projects.jpg)
 
-<details>
-<summary>Project detail and mobile previews</summary>
-<img src="docs/preview-case-study.jpg" alt="Actual transit support hub concept dialog">
-<img src="docs/preview-mobile.jpg" alt="Actual mobile homepage at 390 CSS pixels" width="390">
-</details>
+| Project detail | Mobile homepage |
+| --- | --- |
+| ![Actual transit support hub concept dialog](docs/preview-case-study.jpg) | <img src="docs/preview-mobile.jpg" alt="Actual mobile homepage at 390 CSS pixels" width="300"> |
 
 The project's inquiry form does not ask for personal details and makes no submission. It validates the category, objective, timeline and site status, builds a readable local preview, and downloads Markdown. The browser form uses a fail-closed dialog method in the absence of JavaScript.
 
